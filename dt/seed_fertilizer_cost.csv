@@ -1,0 +1,15 @@
+Crop,Fertilizer,Seed_Cost,Fertilizer_Cost
+Rice,Urea,50,30
+Rice,DAP,50,35
+Wheat,Urea,45,25
+Wheat,DAP,45,30
+Maize,NPK,60,40
+Maize,Urea,60,30
+Cotton,Urea,55,35
+Cotton,NPK,55,40
+Sugarcane,Urea,70,50
+Sugarcane,DAP,70,55
+Tomato,NPK,40,25
+Tomato,Urea,40,20
+Potato,NPK,45,30
+Potato,Urea,45,25
